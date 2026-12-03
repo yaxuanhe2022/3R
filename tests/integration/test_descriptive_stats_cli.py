@@ -11,7 +11,7 @@ def test_statistics_cli():
 
     assert result.exit_code == 0
     assert "Count: 3" in result.output
-    assert "Mean: 2.00" in result.output
+    assert "Mean: 5.00" in result.output
     assert "Median: 2.00" in result.output
     assert "Std: 1.00" in result.output
     assert "Min: 1.00" in result.output

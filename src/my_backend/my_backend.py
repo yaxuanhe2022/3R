@@ -30,4 +30,5 @@ def descriptive_stats(numbers):
         "Std": statistics.stdev(numbers),
         "Min": min(numbers),
         "Max": max(numbers),
+        "Variance": statistics.variance(numbers),
     }
